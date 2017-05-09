@@ -1,12 +1,12 @@
 ## Gods
-[Illumiel]() -- light and life (see detail)
+[Illumiel](illumiel) -- light and life (see detail)
 
-[Esmelda]() -- rebirth and pestilence (necromancy) -- write detail?
+[Esmelda](esmelda) -- rebirth and pestilence (necromancy) -- write detail?
 
 ## Countries
-[Therent]() -- starting point
+[Therent](therent) -- starting point
 
 
 
 ## Planes
-[Familiar plane]()..
+[Familiar plane](familiar plane)..
