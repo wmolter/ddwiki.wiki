@@ -1,0 +1,1 @@
+Goddess of rebirth and pestilence (necromancy)
