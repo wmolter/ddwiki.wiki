@@ -1,4 +1,5 @@
-![Therent Map](file:///C:/Users/Will/Pictures/D&D/therent.jpg)
+![Therent Map](Therent_Map)
+
 The rent (where gods fought)...blurred into Therent when it became a country, not just a region.
 
 [The Scar](The_Scar) in its center as well as the quick changes in biome give it its name… in truth the scar was seared forever when the first great mages of two legs destroyed the ethereal portal (agxer gxa Daruil, portal to the true beginning in [draconian](Draconian).  The portal had existed for many years, generally not a problem, although aether creatures would find their way into this plane.. Partly a show of force, but this was after increased attacks by ethereal..
